@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Inici | Vilanova a peu</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <a class="salta" href="#contingut">Salta al contingut</a>
+    <!-- La capçalera i el menú són comuns a les cinc pàgines. -->
+    <header class="capcalera">
+        <div class="amplada barra">
+            <a class="marca" href="index.html">Vilanova a peu</a>
+            <nav aria-label="Navegació principal">
+                <ul>
+                <li><a href="index.html" aria-current="page">Inici</a></li>
+                <li><a href="llocs.html">Llocs</a></li>
+                <li><a href="rutes.html">Rutes</a></li>
+                <li><a href="galeria.html">Galeria</a></li>
+                <li><a href="contacte.html">Contacte</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="amplada" id="contingut" tabindex="-1">
+        <section class="portada">
+            <div class="portada-text">
+                <h1>Vilanova i la Geltrú a peu</h1>
+                <p>Una guia curta per triar què veure a Vilanova. Hi ha llocs del centre, museus i un parell d’idees per passejar vora el mar.</p>
+                <a class="boto" href="rutes.html">Veure les rutes</a>
+            </div>
+            <figure>
+                <img src="imatges/port.jpg" alt="Vista del port de Vilanova i el far de Sant Cristòfol">
+                <figcaption>El port i el far de Sant Cristòfol</figcaption>
+            </figure>
+        </section>
+        <section aria-labelledby="comenca">
+            <h2 id="comenca">Per on començar</h2>
+            <div class="targetes">
+                <article>
+                    <h3>El centre i la Geltrú</h3>
+                    <p>La plaça de la Vila i el castell són dues parades per conèixer el nucli antic.</p>
+                    <a href="llocs.html#centre">Llocs del centre</a>
+                </article>
+                <article>
+                    <h3>Un passeig vora l’aigua</h3>
+                    <p>Pots combinar el passeig marítim amb una parada a la platja de Ribes Roges.</p>
+                    <a href="llocs.html#mar">Llocs de mar</a>
+                </article>
+                <article>
+                    <h3>Museus prop de l’estació</h3>
+                    <p>Hi ha dos museus a tocar de l’estació: el del Ferrocarril i el Víctor Balaguer.</p>
+                    <a href="llocs.html#museus">Llocs per visitar sota cobert</a>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer class="peu">
+        <div class="amplada barra">
+            <p>Vilanova a peu · Projecte de Llenguatges de Marques</p>
+            <a href="galeria.html#credits">Crèdits de les fotos</a>
+        </div>
+    </footer>
+</body>
+</html>

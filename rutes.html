@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rutes a peu | Vilanova a peu</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <a class="salta" href="#contingut">Salta al contingut</a>
+    <!-- La capçalera i el menú són comuns a les cinc pàgines. -->
+    <header class="capcalera">
+        <div class="amplada barra">
+            <a class="marca" href="index.html">Vilanova a peu</a>
+            <nav aria-label="Navegació principal">
+                <ul>
+                <li><a href="index.html">Inici</a></li>
+                <li><a href="llocs.html">Llocs</a></li>
+                <li><a href="rutes.html" aria-current="page">Rutes</a></li>
+                <li><a href="galeria.html">Galeria</a></li>
+                <li><a href="contacte.html">Contacte</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="amplada" id="contingut" tabindex="-1">
+        <h1>Rutes a peu</h1>
+        <p class="entrada">Tres idees que pots fer per separat o combinar en una visita.</p>
+        <!-- El contenidor permet desplaçar la taula si la pantalla és estreta. -->
+        <section class="taula" tabindex="0" aria-label="Itineraris a peu">
+            <table>
+                <caption>Propostes de recorregut</caption>
+                <thead>
+                    <tr><th scope="col">Ruta</th><th scope="col">Inici</th><th scope="col">Acabament</th><th scope="col">Què hi ha</th></tr>
+                </thead>
+                <tbody>
+                    <tr><th scope="row">Centre</th><td>Plaça de la Vila</td><td>Castell de la Geltrú</td><td>Porxos i carrers del nucli antic</td></tr>
+                    <tr><th scope="row">Mar</th><td>Passeig del Carme</td><td>Platja de Ribes Roges</td><td>Passeig i platja de sorra</td></tr>
+                    <tr><th scope="row">Museus</th><td>Estació de tren</td><td>Biblioteca Museu Víctor Balaguer</td><td>Locomotores al Museu del Ferrocarril i obres d’art al Víctor Balaguer</td></tr>
+                </tbody>
+            </table>
+        </section>
+        <section>
+            <h2>Abans de sortir</h2>
+            <ol>
+                <li>Tria una ruta i mira <a href="llocs.html">els llocs que vols veure</a>.</li>
+                <li>Comprova l’horari si tens pensat visitar un museu.</li>
+                <li>Si arribes amb tren, pots començar pels dos museus.</li>
+            </ol>
+        </section>
+    </main>
+    <footer class="peu">
+        <div class="amplada barra">
+            <p>Vilanova a peu · Projecte de Llenguatges de Marques</p>
+            <a href="galeria.html#credits">Crèdits de les fotos</a>
+        </div>
+    </footer>
+</body>
+</html>

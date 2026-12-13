@@ -1,0 +1,103 @@
+:root {
+    color: #193740;
+    background: #f2f6f7;
+    font: 100%/1.55 Arial, sans-serif;
+    --mar: #194c60;
+    --fons: #f2f6f7;
+    --paper: #fff;
+    --vora: #c7d9df;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: #15506a; }
+a:hover { color: #752f1b; }
+:focus-visible { outline: 3px solid #a13f20; outline-offset: 3px; }
+
+/* Aquest enllaç queda a l'abast del teclat al primer tabulador. */
+.salta { position: absolute; left: 1rem; top: -6rem; z-index: 2; background: white; padding: .5rem; }
+.salta:focus { top: .5rem; }
+.amplada { width: min(92%, 70rem); margin-inline: auto; }
+.capcalera { background: var(--mar); color: white; }
+.capcalera a { color: white; }
+.capcalera a:focus-visible { outline-color: white; }
+.barra { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.marca { font-weight: bold; font-size: 1.25rem; text-decoration: none; white-space: nowrap; }
+nav ul { display: flex; flex-wrap: wrap; gap: .2rem; margin: 0; padding: .45rem 0; list-style: none; }
+nav a { display: block; padding: .4rem .75rem; text-decoration: none; border-radius: .2rem; }
+nav a:hover, nav a[aria-current="page"] { background: #296781; }
+nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: .25rem; }
+main { min-height: 70vh; padding-block: 2rem 3rem; }
+h1, h2, h3 { line-height: 1.2; margin-top: 0; }
+h1 { font-size: 2.35rem; margin-bottom: .65rem; }
+h2 { font-size: 1.5rem; }
+h3 { font-size: 1.15rem; }
+.entrada, section > p { max-width: 65ch; }
+main section + section, .taula + section { margin-top: 2rem; }
+.peu { border-top: 1px solid var(--vora); background: #e3edf0; padding-block: .45rem; font-size: .9rem; }
+
+/* Flexbox per a la portada i les targetes. */
+.portada { display: flex; align-items: center; gap: 2.25rem; padding: 1.5rem; background: #e6eff2; border: 1px solid var(--vora); }
+.portada-text { flex: 1; }
+.portada figure { flex: 1.2; margin: 0; min-width: 0; }
+.portada img { width: 100%; height: auto; display: block; aspect-ratio: 16 / 10; object-fit: cover; }
+.portada figcaption { font-size: .9rem; margin-top: .3rem; }
+.targetes { display: flex; flex-wrap: wrap; gap: 1rem; }
+.targetes article { flex: 1 1 16rem; padding: 1rem; border: 1px solid var(--vora); background: var(--paper); }
+.boto { display: inline-block; padding: .65rem .9rem; background: var(--mar); color: white; border: 1px solid var(--mar); border-radius: .25rem; text-decoration: none; font: inherit; cursor: pointer; }
+.boto:hover { background: #12384a; color: white; }
+.nota { margin-top: 1.5rem; border-left: .25rem solid var(--mar); padding: .4rem 1rem; background: #e6eff2; }
+
+/* La galeria passa de tres a dues columnes i després a una. */
+.galeria { display: flex; flex-wrap: wrap; gap: 1rem; }
+.galeria figure { flex: 0 1 calc((100% - 2rem) / 3); min-width: 0; margin: 0; background: var(--paper); border: 1px solid var(--vora); }
+.galeria a { display: block; overflow: hidden; }
+.galeria img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: transform .2s ease; }
+.galeria a:hover img, .galeria a:focus-visible img { transform: scale(1.045); }
+.galeria figcaption { padding: .6rem .75rem; }
+.credits { margin-top: 2rem; }
+.credits li + li { margin-top: .25rem; }
+
+/* Si falta espai, el desplaçament queda dins del contenidor de la taula. */
+.taula { max-width: 100%; overflow-x: auto; }
+table { width: 100%; min-width: 29rem; border-collapse: collapse; background: var(--paper); }
+caption { text-align: left; font-weight: bold; padding-block: .5rem; }
+th, td { border: 1px solid var(--vora); padding: .7rem; text-align: left; }
+thead { color: white; background: var(--mar); }
+tbody tr:nth-child(even) { background: #eaf2f4; }
+tbody tr:hover { background: #f7eadb; }
+
+/* Camps i validació del formulari de contacte. */
+form { max-width: 45rem; padding: 1.25rem; border: 1px solid var(--vora); background: var(--paper); }
+form > p:first-child { margin-top: 0; }
+form > div { margin-bottom: 1rem; }
+.fila-camps { display: flex; gap: 1rem; }
+.fila-camps > div { flex: 1; min-width: 0; }
+label { display: block; font-weight: bold; margin-bottom: .25rem; }
+input, textarea { width: 100%; padding: .55rem; font: inherit; border: 1px solid #728b93; border-radius: .2rem; }
+input:focus, textarea:focus { border-color: var(--mar); }
+input:user-invalid, textarea:user-invalid { border: 2px solid #a13f20; }
+textarea { resize: vertical; }
+#resultat { margin-bottom: 0; font-weight: bold; }
+#resultat:empty { display: none; }
+
+@media (max-width: 768px) {
+    .barra { flex-wrap: wrap; gap: .35rem; }
+    .capcalera .barra { padding-top: .5rem; }
+    .galeria figure { flex-basis: calc((100% - 1rem) / 2); }
+    .portada { gap: 1.25rem; }
+    h1 { font-size: 1.95rem; }
+}
+
+@media (max-width: 480px) {
+    .portada, .fila-camps { flex-direction: column; align-items: stretch; }
+    .portada { padding: 1rem; }
+    .galeria figure { flex-basis: 100%; }
+    nav a { padding-inline: .4rem; }
+    h1 { font-size: 1.7rem; }
+    th, td { padding: .45rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .galeria img { transition: none; }
+}

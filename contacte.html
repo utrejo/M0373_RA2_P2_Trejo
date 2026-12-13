@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contacte | Vilanova a peu</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/contacte.js" defer></script>
+</head>
+<body>
+    <a class="salta" href="#contingut">Salta al contingut</a>
+    <!-- La capçalera i el menú són comuns a les cinc pàgines. -->
+    <header class="capcalera">
+        <div class="amplada barra">
+            <a class="marca" href="index.html">Vilanova a peu</a>
+            <nav aria-label="Navegació principal">
+                <ul>
+                <li><a href="index.html">Inici</a></li>
+                <li><a href="llocs.html">Llocs</a></li>
+                <li><a href="rutes.html">Rutes</a></li>
+                <li><a href="galeria.html">Galeria</a></li>
+                <li><a href="contacte.html" aria-current="page">Contacte</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="amplada" id="contingut" tabindex="-1">
+        <h1>Contacte</h1>
+        <p class="entrada" id="demo">Formulari de demostració. Pots provar la validació, però el missatge no s’envia.</p>
+        <form id="contacte" aria-describedby="demo">
+            <p>Tots els camps són obligatoris.</p>
+            <div class="fila-camps">
+                <div>
+                    <label for="nom">Nom i cognoms</label>
+                    <input id="nom" name="nom" autocomplete="name" required minlength="3" maxlength="80" placeholder="Júlia Serra">
+                </div>
+                <div>
+                    <label for="correu">Adreça electrònica</label>
+                    <input type="email" id="correu" name="correu" autocomplete="email" required maxlength="120" placeholder="nom@exemple.cat">
+                </div>
+            </div>
+            <div>
+                <label for="assumpte">Assumpte</label>
+                <input id="assumpte" name="assumpte" required minlength="3" maxlength="80" placeholder="Suggeriment de ruta">
+            </div>
+            <div>
+                <label for="missatge">Missatge</label>
+                <textarea id="missatge" name="missatge" rows="5" required minlength="10" maxlength="1000" aria-describedby="ajuda"></textarea>
+                <small id="ajuda">Escriu com a mínim 10 caràcters.</small>
+            </div>
+            <button class="boto" type="submit" disabled>Comprovar missatge</button>
+            <p id="resultat" role="status"></p>
+            <noscript><p>Cal JavaScript per provar el formulari.</p></noscript>
+        </form>
+    </main>
+    <footer class="peu">
+        <div class="amplada barra">
+            <p>Vilanova a peu · Projecte de Llenguatges de Marques</p>
+            <a href="galeria.html#credits">Crèdits de les fotos</a>
+        </div>
+    </footer>
+</body>
+</html>
